@@ -1,5 +1,5 @@
 # 💫 About Me:
-- 🔭 I’m currently working on my 3rd-year engineering curriculum and coding challenges<br>- 👯 I’m looking to collaborate on academic projects and mini-tools built with Java or Python<br>- 🤝 I’m looking for help with algorithmic problem-solving and software design fundamentals<br>- 🌱 I’m currently learning Java OOP, collections framework, and Python scripting<br>- 💬 Ask me about what I'm learning in engineering or Java basics<br>- ⚡ Fun fact: Java was originally named "Oak" before being renamed after coffee!
+-  I’m currently working on my 3rd-year engineering curriculum and coding challenges<br>-  I’m looking to collaborate on academic projects and mini-tools built with Java or Python<br>-  I’m looking for help with algorithmic problem-solving and software design fundamentals<br>-  I’m currently learning Java OOP, collections framework, and Python scripting<br>-  Ask me about what I'm learning in engineering or Java basics<br>-  Fun fact: Java was originally named "Oak" before being renamed after coffee!
 
 
 ## 🌐 Socials:
